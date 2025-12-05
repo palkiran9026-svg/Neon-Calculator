@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Poppins, sans-serif;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    flex-direction: column; /* 👈 Important for watermark top me dikhane ke liye */
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at center, #1b0034, #000);
+}
+
+/* 🔥 Watermark Name Style */
+.watermark{
+    color: rgba(255,255,255,0.3);
+    font-size: 20px;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px #7b00ff;
+    user-select: none;
+}
+
+.calculator{
+    padding: 20px;
+    border-radius: 25px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+    box-shadow: 0 0 25px #7b00ff;
+}
+
+.display input{
+    width: 330px;
+    padding: 20px;
+    font-size: 45px;
+    border: none;
+    outline: none;
+    margin: 10px 0;
+    text-align: right;
+    background: transparent;
+    color: #fff;
+    text-shadow: 0 0 10px #b927ff;
+}
+
+.row button{
+    width: 70px;
+    height: 70px;
+    margin: 10px;
+    font-size: 22px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    color: #fff;
+    background: rgba(255,255,255,0.1);
+    box-shadow: 0 0 10px #7b00ff;
+    transition: 0.2s;
+}
+
+.row button:hover{
+    box-shadow: 0 0 20px #d400ff, 0 0 40px #7b00ff;
+    transform: scale(1.1);
+}
+
+.opr{
+    color: #ff2df6;
+}
+
+#eqBtn{
+    background: #d400ff;
+    box-shadow: 0 0 20px #d400ff, 0 0 40px #7b00ff;
+    font-weight: bold;
+}
