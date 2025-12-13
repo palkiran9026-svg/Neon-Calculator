@@ -14,7 +14,7 @@ body{
     background: radial-gradient(circle at center, #1b0034, #000);
 }
 
-/* 🔥 Watermark Name Style */
+/* Watermark Name Style */
 .watermark{
     color: rgba(255,255,255,0.3);
     font-size: 20px;
@@ -73,3 +73,4 @@ body{
     box-shadow: 0 0 20px #d400ff, 0 0 40px #7b00ff;
     font-weight: bold;
 }
+
